@@ -2,7 +2,7 @@
 
 This repository contains my basic tasks and exercises related to **Regular Expressions (RegEx)**. I'm currently learning how to use RegEx for pattern matching, validation, and text manipulation.
 
-## 📚 What’s Inside
+## 📚 What’s
 
 - `task1.txt` – Matching email addresses
 - `task2.txt` – Validating phone numbers
