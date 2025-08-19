@@ -8,7 +8,7 @@ This repository contains my basic tasks and exercises related to **Regular Expre
 - `task2.txt` – Validating phone numbers
 - `task3.txt` – Extracting dates from text
 - `task4.txt` – Finding hashtags in social media posts
-- `task5.txt` – Replacing specific words in a sentence
+- `task5.txt` – Replacing specific words in a sentence.
 
 ## 🛠 Technologies Used
 
